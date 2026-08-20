@@ -1,4 +1,4 @@
-"""A simple bank management system for a small Python project."""
+"""Bank Management System."""
 
 from abc import ABC, abstractmethod
 from typing import Dict, List
